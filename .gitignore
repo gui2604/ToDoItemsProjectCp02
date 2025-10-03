@@ -1,0 +1,51 @@
+﻿## Compilação .NET
+bin/
+obj/
+out/
+[Bb]uild/
+[Ll]og/
+[Dd]ebug/
+[Rr]elease/
+
+## Visual Studio / VSCode
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Arquivos de sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Logs
+*.log
+
+## Banco local / cache
+*.db
+*.mdf
+*.ldf
+
+## Docker
+*.pid
+*.seed
+docker-compose.override.yml
+
+## Pacotes (recuperados via NuGet)
+*.nupkg
+*.snupkg
+*.nuspec
+*.dll
+*.exe
+*.cache
+*.pdb
+*.so
+*.dylib
+*.app
+
+## Outros
+node_modules/
+wwwroot/lib/
