@@ -1,10 +1,12 @@
 ﻿3ESPV - CP02 - TO-DO APPLICATION
 👥 Grupo
+```bash
 Guilherme Barreto Santos – rm97674 
 Henrique Parra – RM551973
 Nicolas Oliveira - RM98939
 Roberto Oliveira - RM551460
 Tony Willian - RM550667
+```
 
 # 📌 ToDoItemsProjectCp02
 
